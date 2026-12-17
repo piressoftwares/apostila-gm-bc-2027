@@ -1,0 +1,65 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 290" role="img" aria-label="Brasão da Apostila Preparatória BC 2027">
+  <defs>
+    <linearGradient id="ouro" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD24A"/><stop offset=".55" stop-color="#F5B700"/><stop offset="1" stop-color="#B98600"/>
+    </linearGradient>
+    <linearGradient id="campo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#173A6B"/><stop offset="1" stop-color="#0B1F3A"/>
+    </linearGradient>
+    <clipPath id="dentro"><path d="M52 44H188V142C188 192 156 222 120 236C84 222 52 192 52 142Z"/></clipPath>
+    <path id="folha" d="M0 0C5-7 15-8 22 0C15 8 5 7 0 0Z"/>
+  </defs>
+
+  <!-- louros -->
+  <g fill="url(#ouro)">
+    <g id="ramo">
+      <path d="M112 266C58 256 16 214 12 128" fill="none" stroke="url(#ouro)" stroke-width="3" stroke-linecap="round"/>
+      <use href="#folha" transform="translate(14 150) rotate(-100)"/>
+      <use href="#folha" transform="translate(14 150) rotate(-20)"/>
+      <use href="#folha" transform="translate(19 177) rotate(-110)"/>
+      <use href="#folha" transform="translate(19 177) rotate(-30)"/>
+      <use href="#folha" transform="translate(30 203) rotate(-125)"/>
+      <use href="#folha" transform="translate(30 203) rotate(-42)"/>
+      <use href="#folha" transform="translate(47 226) rotate(-140)"/>
+      <use href="#folha" transform="translate(47 226) rotate(-58)"/>
+      <use href="#folha" transform="translate(70 246) rotate(-155)"/>
+      <use href="#folha" transform="translate(70 246) rotate(-72)"/>
+      <use href="#folha" transform="translate(12 126) rotate(-80)"/>
+    </g>
+    <use href="#ramo" transform="translate(240 0) scale(-1 1)"/>
+  </g>
+
+  <!-- escudo -->
+  <path d="M40 30H200V142C200 200 162 234 120 250C78 234 40 200 40 142Z" fill="url(#ouro)"/>
+  <path d="M46 37H194V142C194 196 159 228 120 243C81 228 46 196 46 142Z" fill="#0B1F3A"/>
+  <path d="M52 44H188V142C188 192 156 222 120 236C84 222 52 192 52 142Z" fill="url(#campo)"/>
+
+  <g clip-path="url(#dentro)">
+    <!-- chefe com estrela -->
+    <rect x="52" y="44" width="136" height="38" fill="url(#ouro)"/>
+    <path d="M120 49l4.4 9.1 10 1.4-7.2 7 1.7 9.9-8.9-4.7-8.9 4.7 1.7-9.9-7.2-7 10-1.4z" fill="#0B1F3A"/>
+    <!-- mar -->
+    <g fill="none" stroke="#F5B700" stroke-width="4" stroke-linecap="round" opacity=".9">
+      <path d="M44 190c12-8 24-8 36 0s24 8 36 0 24-8 36 0 24 8 36 0 24-8 36 0"/>
+      <path d="M44 206c12-8 24-8 36 0s24 8 36 0 24-8 36 0 24 8 36 0 24-8 36 0" opacity=".7"/>
+      <path d="M44 222c12-8 24-8 36 0s24 8 36 0 24-8 36 0 24 8 36 0 24-8 36 0" opacity=".45"/>
+    </g>
+  </g>
+
+  <!-- livro aberto -->
+  <g stroke="#F5B700" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M120 112C106 102 88 101 74 106V160C88 155 106 156 120 166Z" fill="#F6F3EC"/>
+    <path d="M120 112C134 102 152 101 166 106V160C152 155 134 156 120 166Z" fill="#FFFFFF"/>
+  </g>
+  <g stroke="#0B1F3A" stroke-width="2" stroke-linecap="round" opacity=".55">
+    <path d="M84 118c10-3 20-2 28 3M84 128c10-3 20-2 28 3M84 138c10-3 20-2 28 3M84 148c10-3 20-2 28 3"/>
+    <path d="M156 118c-10-3-20-2-28 3M156 128c-10-3-20-2-28 3M156 138c-10-3-20-2-28 3M156 148c-10-3-20-2-28 3"/>
+  </g>
+  <path d="M120 112V166" stroke="#B98600" stroke-width="2.5"/>
+
+  <!-- faixa -->
+  <path d="M14 250L40 242V274H14L24 262Z" fill="url(#ouro)"/><path d="M226 250L200 242V274H226L216 262Z" fill="url(#ouro)"/>
+  <path d="M34 238H206V272H34Z" fill="#0B1F3A" stroke="url(#ouro)" stroke-width="3"/>
+  <text x="120" y="259.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="12" letter-spacing="1.6" fill="#F5B700">PREPARATÓRIO · 2027</text>
+</svg>
+<!-- Assinatura (não remover): PS-2026-12-17-d5c4dd8f98e0 -->
